@@ -1,0 +1,82 @@
+.app {
+  max-width: 1120px;
+  margin: 40px auto;
+  padding: 24px;
+  font-family: Inter, Arial, sans-serif;
+}
+
+h1 {
+  text-align: center;
+  font-size: 28px;
+  margin-bottom: 20px;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: 52px repeat(10, 100px);
+  gap: 0;
+  justify-content: center;
+}
+
+.header,
+.corner {
+  height: 38px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 600;
+  background: #f3f4f6;
+  border: 1px solid #d1d5db;
+  color: #374151;
+}
+
+.cell {
+  width: 100px;
+  box-sizing: border-box;
+  padding: 0 10px;
+  border: 1px solid #d1d5db;
+  background: #ffffff;
+  color: #111827;
+  font-size: 14px;
+}
+
+.cell::placeholder {
+  color: #9ca3af;
+}
+
+.cell:focus {
+  background: #fff7cc;
+  outline: 2px solid #111827;
+  outline-offset: -2px;
+}
+
+.cell:hover {
+  background: #f8fafc;
+}
+
+.row-fragment {
+  display: contents;
+}
+
+.error {
+  max-width: 600px;
+  margin: 0 auto 16px;
+  padding: 6px;
+  background: #fee2e2;
+  border: 1px solid #dc2626;
+  color: #991b1b;
+  border-radius: 6px;
+}
+
+.help {
+  margin-top: 20px;
+  text-align: center;
+  color: #9ca3af;
+}
+
+code {
+  background: #111827;
+  color: #ffffff;
+  padding: 4px 8px;
+  border-radius: 4px;
+}
